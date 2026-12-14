@@ -2,7 +2,7 @@ name: Blog Post
 on: 
     push:
     schedule:
-        - cron: '30 * * * *'
+        - cron: '30 3 * * *'
     workflow_dispatch:
     
 jobs: 
@@ -15,4 +15,4 @@ jobs:
               with: 
                 comment_tag_name: "BLOG-POST-LIST"
                 max_post_count: "4"
-                feed_list: "https://medium.com/feed/@divjot121"
+                feed_list: "https://www.divjotsingh.com/blog/rss.xml"
