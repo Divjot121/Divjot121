@@ -44,7 +44,7 @@ I spoke at TEDxGNDEC on 22 March 2026, gave a Josh Talks keynote in 2023, and ha
 
 **From the blog**
 <!-- BLOG-POST-LIST:START -->
-- [Hello, World! I'm Divjot Singh Arora.](https://www.divjotsingh.com/blog/hello-world-introduction)
+- [Hello, World! I&#39;m Divjot Singh Arora.](https://www.divjotsingh.com/blog/hello-world-introduction)
 <!-- BLOG-POST-LIST:END -->
 
 **On YouTube**
