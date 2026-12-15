@@ -44,7 +44,10 @@ I spoke at TEDxGNDEC on 22 March 2026, gave a Josh Talks keynote in 2023, and ha
 
 **From the blog**
 <!-- BLOG-POST-LIST:START -->
-- [Hello, World! I&#39;m Divjot Singh Arora.](https://www.divjotsingh.com/blog/hello-world-introduction)
+- [Delimitation 2026: every state&#39;s new seats, and what changes for women](https://www.divjotsingh.com/blog/delimitation-2026-state-wise-seats-women-reservation)
+- [India–Canada trade deal: what PM Modi&#39;s visit changed](https://www.divjotsingh.com/blog/india-canada-trade-deal-cepa-modi-visit)
+- [Why is the Strait of Hormuz so important?](https://www.divjotsingh.com/blog/why-is-the-strait-of-hormuz-important)
+- [Why are RAM prices so high, and when will they drop?](https://www.divjotsingh.com/blog/why-are-ram-prices-so-high)
 <!-- BLOG-POST-LIST:END -->
 
 **On YouTube**
