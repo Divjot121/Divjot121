@@ -44,10 +44,10 @@ I spoke at TEDxGNDEC on 22 March 2026, gave a Josh Talks keynote in 2023, and ha
 
 **From the blog**
 <!-- BLOG-POST-LIST:START -->
+- [Who is the next UN Secretary-General? Why nobody has won yet](https://www.divjotsingh.com/blog/who-is-the-next-un-secretary-general-2027)
 - [WhatsApp username not available? Why, and how to reserve one](https://www.divjotsingh.com/blog/whatsapp-username-not-available-reserve-key-india)
 - [VBYLD 2027: results, dates and how you are really marked](https://www.divjotsingh.com/blog/vbyld-2027-result-dates-marking-scheme-selection)
 - [How to become a TEDx speaker, and do TEDx speakers get paid?](https://www.divjotsingh.com/blog/how-to-become-a-tedx-speaker-do-they-get-paid)
-- [Vercel “A commit author is required”: what it means, the fix](https://www.divjotsingh.com/blog/vercel-a-commit-author-is-required-fix)
 <!-- BLOG-POST-LIST:END -->
 
 **On YouTube**
